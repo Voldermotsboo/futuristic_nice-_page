@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.nicepage{
+    position: fixed;
+    z-index: 9999;
+    right: 0;
+    left: 0;
+    top: 0;
+    background-color: #f2f2f2;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    padding: 20px 0px 10px;
+    padding-left: 20px;
+}
+
+.nicepage .responsive-list{
+    list-style-type: none;
+    display: flex;
+    justify-items: center;
+    margin-left: 30rem;
+}
+
+.logo-line{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 1rem;
+    margin: 6rem 0rem 1rem 7rem ; 
+}
+
+.logo-line .Robotic-future-drop-down{
+    list-style-type: none;
+    overflow: hidden;
+    float: left;
+    display:flex;
+    justify-content:space-between;
+    margin-left: 50rem;
+}
+
+.robotimage{
+    width: 100%;
+    height: auto;    
+}
+
+.circlegradient2{
+    position: absolute;
+    position: static;
+    top: 0;
+    margin-top: -42.8rem;
+    margin-left: 4rem;
+    size: 1px;
+}
+
+.robotimage-text{
+    position: absolute;
+    top: 20rem;
+    font-weight: 100;
+    color: #fff;
+    padding: 10px;
+    font-size: 4rem;
+    font-family: "Poppins";
+    margin-left: 9rem;
+}
+
+.robotimage-text > p{
+    font-size: 25px;
+    font-weight: 80;
+    margin-right: 32rem;
+}
+
+.Technology-news-sect{
+    display: flex;
+    justify-content: right;
+    top: 0;
+}
+
+.bubbles2{
+    position: absolute;
+    z-index: 1;
+    margin-top: 22rem;
+    margin-left: 5rem; 
+    display: flex;
+    justify-content: right;
+}
+
+
+.Technology-news{
+    margin-top: 35rem;
+    margin-left: 8rem;
+    margin-right: 45rem;
+}
+
+.Technology-news h5{
+    font-family: "Poppins";
+    font-size:19px;
+    font-weight: 160;
+    margin-bottom: 1rem ;
+}
+
+.h-rule{
+    position: absolute;
+    margin-top: 0;
+    
+  
+}
+.Technology-news h2{
+    margin-top: 40px;
+    font-size: 60px;
+    color: #834496;
+    font-family: 'Poppins';
+    text-decoration: 15px  underline #88fbfd;
+   
+    
+}
+
+.Technology-news p{
+    margin-top: 60px;
+    font-size: 20px;
+    color: #4e2928;
+    line-height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button{
+    width: 170px;
+    height: 3rem;
+    color: #874496;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: white;
+    margin-top: 2rem;
+    margin-bottom: 7rem;
+    padding: 15px;
+    padding-bottom: 35px;
+    border: 2px solid;
+    border-color: #55f9fc;
+}
+
+.human-robot-handshake img{
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    margin-top: 83rem;
+    margin-left: 40rem;
+    margin-bottom: rem;
+    border-radius: 50%;
+}
+
+.bubbles3{
+    position: absolute;
+    z-index: 1;
+    margin-top: 94rem;
+    margin-left: -4rem;
+    top: 0;
+}
+
+.circlegradient2-small{
+    position: absolute;
+    top: 0;
+    z-index: 9999;
+    z-index: 2;
+    margin-top: 105rem;
+    margin-left: 63rem;
+}
+
+
+.futuristic-images  .image1{
+    position: absolute;
+    top: 0;
+    margin-top: 125rem;
+    margin-left: 6rem; 
+}
+
+.futuristic-images .image2{
+    position: absolute;
+    top: 0;
+    margin-left: 24rem;
+    margin-top: 115rem;
+    object-fit: contain;
+}
+
+.futuristic-images .image3{
+    position: absolute;
+    top: 0;
+    margin-left: 42rem;
+    margin-top: 125rem;
+}
+
+.futuristic-images .image4{
+    position: absolute;
+    top: 0;
+    margin-left: 61rem;
+    margin-top: 119rem;
+}
+
+.futuristic-images-text span{
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    margin-top: 146rem ;
+    margin-left: 44rem;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif; 
+    color: #fff;
+}
+
+.bubbles4{
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    margin-top: 156rem ;
+    margin-left: 55.5rem;
+}
+
+.Technology-news2 h5{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:19px;
+    font-weight: 160;
+    margin-top: 3rem;
+    margin-left: 8rem;
+    margin-bottom: 1rem ;
+}
+
+.Technology-news2 h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 58px;
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-left: 8rem;
+    color:#834496 ;
+}
+
+.svg-images svg{
+    color: #55f9fc;
+}
+
+@media screen and(max-width:992px) {
+    .nicepage .responsive-list{
+        display: flex;
+    }
+   .robotimage{
+    width: 248px;
+   } 
+    
+}
+
+@media screen and(max-width:576px) {
+    .nicepage .responsive-list{
+        display: none;
+    }
+}
+
+    
+   
+
+
+
+
+   
+
+
+
+
+
+
+
